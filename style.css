@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 18px;
+    font-family: "Kumbh Sans", sans-serif;
+    background-color: hsl(185, 75%, 39%);
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.bottom{
+    position: fixed;
+    bottom: -200px;
+    right: -100px;
+    width: 600px;
+}
+.top{
+    position: fixed;
+    top: -200px;
+    left: -100px;
+    width: 600px;
+}
+.profile-card{
+    position: relative;
+    height: 350px;
+    width: 350px;
+    background-color: white;
+    border-radius: 10px;
+    /* top: 230px;
+    left: 600px; */
+    overflow: hidden;
+}
+.image{
+    width: 350px;
+    height: 170px;
+}
+.picture{
+    border: 5px white solid;
+    height: 85px;
+    width: 85px;
+    border-radius: 50px;
+    position: absolute;
+    bottom: 170px;
+    left: 130px;
+}
+.text1{
+    position: absolute;
+    bottom: 130px;
+    left: 100px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.place{
+    display: flex;
+    justify-content: center;
+    color: gray;
+    position: absolute;
+    bottom: 104px;
+    left: 140px;
+}
+.line{
+    width: 100%;
+    height: 1px;
+    background-color: gainsboro;
+    position: absolute;
+    bottom: 90px;
+}
+.minicontainer1{
+    position: absolute;
+    bottom: 25px;
+    left: 40px;
+}
+.minicontainer2{
+    position: absolute;
+    bottom: 25px;
+    left: 150px;
+}
+.minicontainer3{
+    position: absolute;
+    bottom: 25px;
+    left: 240px;
+}
